@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name" translatable="false">MGitn</string>
+    <string name="default_text">Texto padrão</string>
+    <string name="title_clone_repo">Clonar repositório</string>
+    <string name="preference_file_key" translatable="false">com.manichord.mgit</string>
+
+    <!-- ação -->
+    <string name="action_search">Pesquisar</string>
+    <string name="action_clone">Clonar</string>
+    <string name="action_import_repo">Importar repositório</string>
+    <string name="action_settings">Configurações</string>
+    <string name="action_mode_rename_key">Renomear chave</string>
+    <string name="action_mode_rename_branch">Renomear branch</string>
+    <string name="action_manage_private_key">Chaves privadas</string>
+    <string name="action_generate_private_key">Gerar chave</string>
+    <string name="action_import_private_key">Importar chave</string>
+    <string name="action_mode_show_private_key">Mostrar chave privada</string>
+    <string name="action_mode_show_public_key">Mostrar chave pública</string>
+    <string name="action_mode_edit_key_password">Editar senha da chave</string>
+    <string name="action_feedback">Feedback</string>
+    <string name="action_choose_language">Escolher idioma</string>
+    <string name="action_mode_diff">Diff</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_edit_save">Salvar</string>
+    <string name="action_copy_all">Copiar arquivo inteiro</string>
+    <string name="action_edit_in_other_app">Editar em outro app</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_toggle_drawer">Alternar menu lateral</string>
+    <string name="action_copy_commit_str">Copiar hash do commit</string>
+    <string name="action_create_external_repo">Criar repositório externo</string>
+    <string name="action_share_diff">Compartilhar diff</string>
+    <string name="action_save_diff">Salvar diff</string>
+    <string name="action_send_report">Enviar relatório</string>
+
+    <!-- rótulos -->
+    <string name="label_ok">OK</string>
+    <string name="label_remote_url">URL remota</string>
+    <string name="label_cancel">Cancelar</string>
+    <string name="label_clone">Clonar</string>
+    <string name="label_init">Iniciar</string>
+    <string name="label_delete">Excluir</string>
+    <string name="label_generate_key">Gerar chave</string>
+    <string name="label_dialog_generate_key">Gerar chave</string>
+    <string name="label_username">Usuário</string>
+    <string name="label_password">Senha</string>
+    <string name="label_new_file_name">Novo nome de arquivo</string>
+    <string name="label_key_size">Tamanho da chave</string>
+    <string name="label_rename">Renomear</string>
+    <string name="label_send_feedback">Enviar feedback</string>
+    <string name="label_import">Importar</string>
+    <string name="label_push">Push</string>
+    <string name="label_push_all">Push de tudo</string>
+    <string name="label_create">Criar</string>
+    <string name="label_checkout">Checkout</string>
+    <string name="label_git_name">Nome</string>
+    <string name="label_git_email">Email</string>
+    <string name="label_git_name_per_repo">Nome do committer (este repositório)</string>
+    <string name="label_git_email_per_repo">Email do committer (este repositório)</string>
+    <string name="label_done">Concluído</string>
+    <string name="label_save">Salvar</string>
+    <string name="label_choose_app_to_open">Abrir com…</string>
+    <string name="label_choose_app_to_edit">Editar com…</string>
+    <string name="label_new_branch_name">Novo branch</string>
+    <string name="label_anonymous_checkout">Checkout anônimo</string>
+
+    <!-- títulos -->
+    <string name="title_activity_repo_detail">Repositório</string>
+    <string name="title_activity_import_repository">Importar repositório</string>
+    <string name="title_activity_view_file">Arquivo: </string>
+    <string name="title_activity_commit_diff">Diff:   </string>
+    <string name="title_section1">Seção 1</string>
+    <string name="title_section2">Seção 2</string>
+    <string name="title_section3">Seção 3</string>
+    <string name="tab_files_label">Arquivos</string>
+    <string name="tab_file_label">Arquivo</string>
+    <string name="tab_commits_label">Commits</string>
+    <string name="tab_status_label">Status</string>
+
+    <!-- Mensagens de diálogo -->
+    <string name="dialog_choose_branch_title">Escolher branch</string>
+    <string name="dialog_choose_option">Escolher opção…</string>
+    <string name="dialog_rename_repo_title">Renomear repositório</string>
+    <string name="dialog_rename_repo_hint">Nome do repositório</string>
+    <string name="dialog_delete_repo_title">Confirmar exclusão</string>
+    <string name="dialog_delete_repo_msg">Tem certeza de que deseja excluir este repositório?</string>
+    <string name="dialog_rename_key_title">Renomear</string>
+    <string name="dialog_edit_key_password_title">Senha da chave</string>
+    <string name="dialog_rename_branch_title">Renomear</string>
+    <string name="dialog_choose_language_title">Escolher idioma</string>
+    <string name="dialog_comfirm_import_repo_title">Importar repositório</string>
+    <string name="dialog_comfirm_import_repo_msg">Tem certeza de que deseja importar este repositório?</string>
+    <string name="dialog_merge_title">Escolher branch para mesclar</string>
+    <string name="dialog_merge_checkbox">Commit após mesclagem</string>
+    <string name="dialog_file_delete">Excluir arquivo</string>
+    <string name="dialog_file_delete_msg">Tem certeza de que deseja excluir este arquivo ou diretório do diretório de trabalho?</string>
+    <string name="dialog_file_remove_cached">Remover arquivo do índice</string>
+    <string name="dialog_file_remove_cached_msg">Tem certeza de que deseja remover este arquivo ou diretório do índice?</string>
+    <string name="dialog_file_remove_force">Remover arquivo forçado</string>
+    <string name="dialog_file_remove_force_msg">Tem certeza de que deseja excluir este arquivo ou diretório do diretório de trabalho e do índice?</string>
+    <string name="dialog_key_delete">Excluir chave</string>
+    <string name="dialog_key_delete_msg">Tem certeza de que deseja excluir esta chave?</string>
+    <string name="dialog_branch_delete">Excluir branch</string>
+    <string name="dialog_branch_delete_msg">Tem certeza de que deseja excluir este branch?</string>
+    <string name="dialog_reset_commit_title">Descartar alterações</string>
+    <string name="dialog_reset_commit_msg">Tem certeza de que deseja descartar todas as alterações?</string>
+    <string name="dialog_create_dir_title">Novo diretório</string>
+    <string name="dialog_create_dir_hint">Nome do diretório</string>
+    <string name="dialog_create_file_title">Novo arquivo</string>
+    <string name="dialog_create_file_hint">Nome do arquivo</string>
+    <string name="dialog_comfirm_checkout_commit_title">Confirmar checkout</string>
+    <string name="dialog_comfirm_checkout_commit_msg">Checkout do branch</string>
+    <string name="dialog_profile_preferences_title">Preferências</string>
+    <string name="dialog_prompt_for_password_title">Autenticação necessária</string>
+    <string name="dialog_prompt_for_password_title_auth_fail">Falha na autenticação</string>
+    <string name="dialog_prompt_for_password_checkbox">Salvar usuário e senha</string>
+    <string name="dialog_title_you_want_to">Você deseja…</string>
+    <string name="dialog_create_branch_title">Criar novo branch</string>
+    <string name="dialog_create_branch_hint">Nome do branch</string>
+    <string name="dialog_clone_recursive">Clonar recursivamente</string>
+    <string name="dialog_show_unstaged_diff">Diff não staged</string>
+    <string name="dialog_show_staged_diff">Diff staged</string>
+    <string name="dialog_show_invalid_remote">Relatório de remote inválido</string>
+    <string name="dialog_not_supported">Não suportado</string>
+    <string name="dialog_not_supported_msg">Este recurso não é suportado neste dispositivo, consulte o manual para mais detalhes.</string>
+    <string name="dialog_error_title">Ocorreu um erro</string>
+    <string name="dialog_error_send_report">Enviar relatório de erro</string>
+    <string name="dialog_error_occurred_msg">Ocorreu um erro inesperado</string>
+    <string name="dialog_keymap_title">Teclas de atalho</string>
+    <string name="dialog_keymap_mesg"> C - Commits\n F - Arquivos\n S - Status\n ? - Ajuda\n</string>
+    <string name="dialog_open_remote">Abrir URL remota</string>
+    <string name="dialog_open_remote_title">Escolha o app para abrir a remote %s</string>
+    <string name="dialog_open_remote_no_app_available">Nenhum app disponível para abrir a URL</string>
+    <string name="dialog_permission_not_granted">O MGit precisa que você conceda permissão de escrita para poder gravar repositórios git locais no seu armazenamento; até que isso seja feito, o MGit NÃO funcionará corretamente.</string>
+
+    <!-- Outras -->
+    <string name="pull_msg_init">Executando pull… </string>
+    <string name="progress_left_init">0%</string>
+    <string name="progress_right_init">0/0</string>
+    <string name="push_msg_init">Executando push… </string>
+    <string name="fetch_msg_init">Executando fetch… </string>
+    <string name="title_activity_private_key_manage">Gerenciar chaves privadas</string>
+    <string name="hello_world">Olá, mundo!</string>
+    <string name="title_activity_explore_file">Explorar arquivos</string>
+    <string name="title_activity_settings">Configurações</string>
+    <string name="title_config_repo">Configuração do repositório</string>
+    <string name="feedback_url" translatable="false">https://github.com/maks/MGit/issues/new</string>
+
+    <!-- mensagens toast -->
+    <string name="feedback_subject">Feedback</string>
+    <string name="cannot_delete_branch">não é possível excluir %s</string>
+    <string name="cannot_delete_current_branch">não é possível excluir o branch atualmente selecionado %s</string>
+
+    <!-- Preferências -->
+
+    <string name="preference_repo_location">Local raiz de armazenamento dos repositórios</string>
+    <string name="pref_category_title_general">Geral</string>
+    <string name="pref_key_repo_root_location" translatable="false">repo_root_path</string>
+    <string name="action_select_root_dir">Selecionar como pasta raiz</string>
+    <string name="action_create_new_dir">Criar nova pasta</string>
+    <string name="pref_category_title_git_profile">Perfil Git</string>
+    <string name="pref_key_git_user_name" translatable="false">user.name</string>
+    <string name="preference_git_user_name">Nome do usuário</string>
+    <string name="pref_key_git_user_email" translatable="false">user.email</string>
+    <string name="preference_git_user_email">Email do usuário</string>
+    <string name="pref_category_title_about">Sobre</string>
+    <string name="preference_send_feedback">Feedback</string>
+    <string name="preference_send_feedback_summary">Envie feedback criando uma nova issue no GitHub</string>
+    <string name="preference_key_app_version" translatable="false">app_version</string>
+    <string name="preference_app_version">Versão</string>
+    <string name="preference_manage_ssh_keys_summary">Gerenciar chaves SSH</string>
+    <string name="preference_manage_ssh_keys">Chaves SSH</string>
+    <string name="preference_use_gravatar">Usar imagens do Gravatar</string>
+    <string name="preference_use_gravatar_summary">Carregar imagens de avatar do gravatar.com</string>
+    <string name="pref_key_use_gravatar" translatable="false">use.gravatar</string>
+    <string name="pref_category_title_security">Segurança</string>
+    <string name="preference_use_theme">Selecionar tema de cores</string>
+    <string name="pref_key_use_theme_id" translatable="false">color_theme_id</string>
+    <string name="action_git_profile">Perfil Git</string>
+    <string name="action_open_in_other_app">Abrir em outro app</string>
+    <string name="action_add_private_key">Adicionar chave privada</string>
+
+    <!-- Relatório de falhas via ACRA -->
+    <string name="crash_toast_text">Erro no MGit - reunindo dados para enviar relatório de falha por email</string>
+    <string name="crash_report_email" translatable="false">mgit@manichord.com</string>
+
+    <!-- Filtros de intent -->
+    <string name="cloning">Clonando… </string>
+    <string name="importing">Importando… </string>
+    <string name="clone_with_mgit">Clonar com o MGit</string>
+    <string name="invalid_url">URL inválida!</string>
+    <string name="https" translatable="false">https</string>
+    <string name="http" translatable="false">http</string>
+    <string name="initialising">Inicializando… </string>
+    <string name="git" translatable="false">git</string>
+    <string name="git_extension" translatable="false">.git</string>
+    <string name="ending_with_git" translatable="false">.*\\.git</string>
+    <string name="ssh" translatable="false">ssh</string>
+    <string name="github.com" translatable="false">github.com</string>
+    <string name="gitlab.com" translatable="false">gitlab.com</string>
+    <string name="bitbucket.com" translatable="false">bitbucket.com</string>
+    <string name="notabug.org" translatable="false">notabug.org</string>
+    <string name="repository_already_present">Repositório já existe!</string>
+    <string name="error_no_worktree">Este é um repositório bare (sem diretório de trabalho)!</string>
+    <string name="error_invalid_index">O índice do Git é inválido!</string>
+    <string name="error_file_not_found">Arquivo não encontrado!</string>
+    <string name="preference_eng_lang">Idioma inglês</string>
+    <string name="preference_eng_lang_summary">Usar inglês em vez do idioma padrão</string>
+    <string name="pref_key_use_english" translatable="false">use.english</string>
+    <string name="dialog_access_all_files_title">Permitir que o MGit acesse todos os arquivos</string>
+    <string name="dialog_access_all_files_msg">Para funcionar corretamente e conseguir localizar arquivos modificados no seu diretório de trabalho do git, o MGit precisa de permissão para acessar todos os arquivos.\n\nConceder permissão?</string>
+</resources>

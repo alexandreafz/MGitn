@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="success_add_to_stage">O arquivo foi adicionado ao stage</string>
+    <string name="success_remove_file">O arquivo foi removido</string>
+    <string name="success_commit">As alterações foram commitadas</string>
+    <string name="success_reset">As alterações foram descartadas</string>
+    <string name="success_cherry_pick">Cherry pick realizado com sucesso</string>
+    <string name="success_rebase">Rebase realizado com sucesso</string>
+    <string name="success_checkout_file">Checkout realizado com sucesso</string>
+    <string name="success_remote_added">Remote adicionado</string>
+    <string name="success_remote_removed">Remote removido</string>
+    <string name="success_save">Arquivo salvo com sucesso</string>
+    <string name="msg_now_you_can_edit">O arquivo pode ser editado</string>
+    <string name="msg_commit_str_has_copied">O hash do commit foi copiado</string>
+
+</resources>

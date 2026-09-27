@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="error_invalid_remote">Remote inválido</string>
+    <string name="error_transport">Erro de transporte</string>
+    <string name="error_clone_failed">Falha ao clonar</string>
+    <string name="error_pull_failed_not_on_branch">Falha no pull: não está em um branch</string>
+    <string name="error_pull_failed">Falha no pull</string>
+    <string name="error_diff_failed">Falha ao gerar diff</string>
+    <string name="error_out_of_memory">Memória insuficiente</string>
+    <string name="error_no_edit_app">Nenhum app pode editar o arquivo</string>
+    <string name="error_no_open_app">Nenhum app pode abrir o arquivo</string>
+    <string name="error_can_not_edit_file">Não é possível editar este arquivo neste dispositivo.</string>
+    <string name="error_can_not_open_file">Não é possível abrir este arquivo neste dispositivo.</string>
+    <string name="error_unknown">Ocorreu um erro desconhecido</string>
+    <string name="error_task_running">Já existe uma tarefa em execução para este repositório</string>
+    <string name="error_something_wrong">Algo deu errado</string>
+    <string name="error_repository_not_found">Repositório não encontrado (pode haver algo errado com este repositório)</string>
+
+    <string name="error_rename_repo_fail">Falha ao renomear o repositório</string>
+    <string name="error_invalid_author"><![CDATA[O autor não está no formato Nome <Email>]]></string>
+    <string name="error_no_commit_msg">Nenhuma mensagem de commit especificada</string>
+
+    <string name="error_rebase_abort_failed_in_reset">Não foi possível abortar o rebase ao resetar o repositório</string>
+
+    <string name="error_couldnt_display_all_files_permission">Não foi possível exibir a permissão de Todos os Arquivos.</string>
+
+    <!-- alertas -->
+    <string name="alert_too_short_key_size">O tamanho da chave é muito pequeno (mínimo de 1024 bits para RSA e DSA)</string>
+    <string name="alert_too_long_key_size">O tamanho da chave é muito grande</string>
+    <string name="alert_key_exists">A chave já existe</string>
+    <string name="alert_field_not_empty">O campo não pode estar vazio</string>
+    <string name="alert_remoteurl_required">URL remota obrigatória</string>
+    <string name="alert_localpath_required">Nome do repositório obrigatório</string>
+    <string name="alert_localpath_format">O nome do repositório não pode conter barra.</string>
+    <string name="alert_localpath_repo_exists">O repositório já existe</string>
+    <string name="alert_new_filename_required">Nome do arquivo obrigatório</string>
+    <string name="alert_new_branchname_required">Nome do branch obrigatório</string>
+    <string name="alert_file_exists">O arquivo já existe</string>
+    <string name="alert_filename_format">Erro no formato do nome do arquivo</string>
+    <string name="alert_choose_two_items">Você só pode escolher dois itens</string>
+    <string name="alert_no_items_selected">Nenhum item selecionado</string>
+    <string name="alert_no_older_commits">Não há commits mais antigos para comparar</string>
+    <string name="alert_please_wait_previous_op">A operação anterior ainda está em execução</string>
+    <string name="alert_you_must_choose_one_commit_to_copy">Escolha exatamente um commit para copiar</string>
+    <string name="alert_you_should_input_something">Você deve digitar algo</string>
+    <string name="alert_please_add_a_remote">Adicione um remote primeiro</string>
+    <string name="alert_is_already_a_git_repo">Este diretório já é um repositório Git</string>
+    <string name="alert_save_failed">Falha ao salvar</string>
+    <string name="alert_file_creation_failure">Não foi possível criar o arquivo</string>
+    <string name="error_no_repository">Nenhum repositório encontrado</string>
+
+</resources>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Cherry Pick -->
+    <string name="dialog_cherrypick_title">Cherry Pick</string>
+    <string name="dialog_cherrypick_msg_hint">Hash do commit (copie da lista de commits)</string>
+    <string name="dialog_label_cherrypick">Cherry Pick</string>
+    <string name="dialog_rebase_title">Escolher branch upstream</string>
+
+    <!-- Commit -->
+    <string name="dialog_commit_title">Confirmar alterações</string>
+    <string name="dialog_commit_msg_hint">Mensagem do commit</string>
+    <string name="dialog_commit_author_hint">Autor do commit (opcional)</string>
+    <string name="dialog_commit_is_amend">Corrigir (amend) commit anterior</string>
+    <string name="dialog_commit_auto_stage">Adicionar automaticamente arquivos modificados ao stage</string>
+    <string name="dialog_commit_positive_label">Commit</string>
+
+    <!-- Importar repositório -->
+    <string name="dialog_import_local_path_hint">Caminho local</string>
+    <string name="dialog_import_import_as_external_repo">Importar como repositório externo</string>
+    <string name="dialog_import_set_local_repo_title">Definir caminho local</string>
+
+    <!-- Clonar repositório -->
+    <string name="dialog_clone_local_path_hint">Caminho local</string>
+    <string name="dialog_clone_neutral_label">Iniciar local</string>
+
+    <!-- Iniciar repositório -->
+    <string name="dialog_init_local_path_hint">Caminho local</string>
+    <string name="dialog_init_repo_title">Caminho local</string>
+    <string name="dialog_init_repo_positive_label">Iniciar</string>
+
+    <!-- Adicionar remote -->
+    <string name="dialog_add_remote_title">Adicionar remote</string>
+    <string name="dialog_add_remote_hint_name">Nome do remote</string>
+    <string name="dialog_add_remote_hint_url">URL do remote</string>
+    <string name="dialog_add_remote_positive_label">Concluído</string>
+
+    <!-- Remover remote -->
+    <string name="dialog_remove_remote_title">Remover remote</string>
+    <string name="dialog_remove_remote_positive_label">Concluído</string>
+
+    <!-- Push -->
+    <string name="dialog_push_repo_title">Enviar (push) para…</string>
+    <string name="dialog_push_repo_msg">Tem certeza de que deseja enviar (push) as alterações locais?</string>
+    <string name="dialog_push_is_push_all">Enviar tudo?</string>
+    <string name="dialog_push_is_force_push">Forçar push?</string>
+    <string name="dialog_push_result">Resultado do push</string>
+
+    <!-- Pull -->
+    <string name="dialog_pull_repo_title">Buscar (pull) de &#8230;</string>
+    <string name="dialog_pull_is_force_pull">Forçar pull e resetar para o que foi puxado?</string>
+
+    <!-- Criar externo -->
+    <string name="dialog_create_external_title">Criar repositório externo</string>
+    <string name="dialog_create_external_msg">Deseja criar um repositório Git neste diretório?</string>
+    <string name="dialog_create_external_positive_label">Criar</string>
+
+    <!-- Buscar remote -->
+    <string name="dialog_fetch_title">Fetch</string>
+    <string name="dialog_fetch_positive_button">Fetch</string>
+    <string name="dialog_fetch_all_button">Fetch de tudo</string>
+
+</resources>
