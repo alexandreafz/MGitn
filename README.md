@@ -1,135 +1,107 @@
-# MGit
+# MGitn
 
-MGit is a Git client Android App.
+MGitn é um cliente Git para Android.
 
-This is a continuation of [the SGit project](https://github.com/sheimi/SGit).
+É um fork do [MGit](https://github.com/maks/MGit), que por sua vez é a continuação do [projeto SGit](https://github.com/sheimi/SGit).
 
-[<img src="https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png"
-      alt="Get it on Google Play"
-      height="80">](https://play.google.com/store/apps/details?id=com.manichord.mgit)
-[<img src="https://f-droid.org/badge/get-it-on.png"
-      alt="Get it on F-Droid"
-      height="80">](https://f-droid.org/packages/com.manichord.mgit)
+## Novidades desta versão (em relação ao MGit)
 
-## Notes
+* **Novo identificador de pacote (`com.manichord.mgitn`)** – o app se chama **MGitn** e pode ser instalado lado a lado com o MGit original, sem conflito.
+* **Tradução para Português do Brasil (pt-BR)** – toda a interface do app traduzida.
+* **Importação de repositório como externo por padrão** – ao importar um repositório existente, a opção "importar como externo" já vem marcada. Assim o MGitn usa a pasta original no lugar, em vez de fazer uma cópia, e o repositório sempre reflete o estado atual da pasta no disco.
 
-[![Build Status](https://travis-ci.org/maks/MGit.svg?branch=master)](https://travis-ci.org/maks/MGit)
+## Observações
 
-[![Join the chat at https://gitter.im/MGit-Android/Lobby](https://badges.gitter.im/MGit-Android/Lobby.svg)](https://gitter.im/MGit-Android/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+* Se encontrar algum problema (bugs, travamentos etc.), abra uma [issue no GitHub](https://github.com/alexandreafz/MGitn/issues/new) descrevendo o que aconteceu e como reproduzir.
+* O app requer no mínimo Android 5.0.
 
-[![Translate - with Stringlate](https://img.shields.io/badge/translate%20with-stringlate-green.svg)](https://lonamiwebs.github.io/stringlate/translate?git=https%3A%2F%2Fgithub.com%2Fmaks%2FMGit)
+### Edição de arquivos
 
-* If you encounter any issues (bugs, crashes, etc.) and want to help improve this project, please open an issue on [GitHub](https://github.com/maks/MGit/issues/new) describing: what the issues are; and how they were caused, to allow for re-creation and fixing of bugs.
-* This app requires minimum of for Android v5.0
+O MGitn não tem editor de texto interno. Para editar arquivos, instale um app editor que suporte File Providers.
 
-### Editing Files
+Um editor de código aberto testado com o MGit é o ["Viper Edit, antigo Turbo Editor"](https://github.com/maks/viper-edit).
 
-As of version 1.5.7, MGit no longer provides an internal texteditor, instead if you wish to edit files, you will need to have an editor app installed. 
+## Funcionalidades
 
-An open source editor that has been tested to work with MGit is ["Viper Exit, nee Turbo Editor"](https://github.com/maks/viper-edit)
-
-but others that support File Providers should also work.
-
-## Supported Features
-
-* Create local repositories
-* Clone remote repositories
-* Pull from origin
-* Delete local repositories
-* Browse files
-* Browse commit messages (short)
-* Checkout branches and tags
-* HTTP/HTTPS/SSH are supported (including SSH with private key passphrase)
-* Username/Password authentication is supported
-* Search local repositories
-* Private key management
-* Manually choose code language
-* `git diff` between commits
-* Import existing repositories (that is, you can copy a repository from computer and import to MGit)
-* Checkout remote branches
-* Merge branches
-* Push merged content
-* Edit file via external app that can edit the given file type
-* Commit and push changed files
-* Committer information
-* Prompt for password
-* *Option* to save username/password
+* Criar repositórios locais
+* Clonar repositórios remotos
+* Pull do origin
+* Excluir repositórios locais
+* Navegar pelos arquivos
+* Navegar pelas mensagens de commit (resumidas)
+* Checkout de branches e tags
+* Suporte a HTTP/HTTPS/SSH (incluindo SSH com chave privada protegida por senha)
+* Autenticação por usuário/senha
+* Buscar repositórios locais
+* Gerenciamento de chaves privadas
+* Escolha manual da linguagem do código
+* `git diff` entre commits
+* Importar repositórios existentes (por padrão, como externos – veja acima)
+* Checkout de branches remotas
+* Merge de branches
+* Push do conteúdo mesclado
+* Editar arquivos com um app externo compatível com o tipo do arquivo
+* Commit e push de arquivos alterados
+* Informações do autor do commit
+* Solicitação de senha
+* *Opção* de salvar usuário/senha
 * `git status`
-* Cancel when cloning
-* Add modified file to stage
-* View state of staged files (aka index)
+* Cancelar clonagem em andamento
+* Adicionar arquivos modificados ao stage
+* Ver o estado dos arquivos no stage (index)
 * `git rebase`
-* `git cherrypick`
-* `git checkout <file>` (reset changes of a file)
+* `git cherry-pick`
+* `git checkout <arquivo>` (desfazer alterações de um arquivo)
 
-## Quick start
+## Início rápido
 
-### Clone a remote repository
+### Clonar um repositório remoto
 
-1. Click on the `+` icon to add a new repository
-2. Enter remote URL (see URL format below)
-3. Enter local repository name - note that this is **not** the full path, as MGit stores all  
-repositories in the same local directory (can be changed in MGit settings)
-4. Click the `Clone` button
-5. If required, you will be prompted for credentials to connect to the remote repo. MGit will download the repository (all branches) to your device
+1. Toque no ícone `+` para adicionar um novo repositório
+2. Informe a URL remota (veja o formato abaixo)
+3. Informe o nome do repositório local – **não** é o caminho completo, pois o MGitn guarda todos os repositórios no mesmo diretório local (pode ser alterado nas configurações)
+4. Toque no botão `Clonar`
+5. Se necessário, informe as credenciais do repositório remoto. O MGitn baixará o repositório (todas as branches) para o aparelho
 
-### Create a local repository
-1. Click on the `+` icon to add a new repository
-2. Click on `Init Local` to create a local repository
-3. Enter the name for this repository when prompted
-4. A local empty repo will be created
+### Criar um repositório local
 
-### URL format
+1. Toque no ícone `+` para adicionar um novo repositório
+2. Toque em `Iniciar`
+3. Informe o nome do repositório
+4. Um repositório local vazio será criado
 
-#### SSH URLs
+### Formato de URL
 
-* SSH running on standard port (22): `ssh://username@server_name/path/to/repo`
-* SSH running on non-standard port: `ssh://username@server_name:port/path/to/repo`
-* `username` is needed - by default, MGit tries to connect as root.
+#### URLs SSH
 
-#### HTTP(S) URLs
+* SSH na porta padrão (22): `ssh://usuario@servidor/caminho/do/repo`
+* SSH em outra porta: `ssh://usuario@servidor:porta/caminho/do/repo`
+* O `usuario` é obrigatório – por padrão, o app tenta conectar como root.
 
-* HTTP(S) URL: `https://server_name/path/to/repo`
+#### URLs HTTP(S)
 
-## ToDo List
+* `https://servidor/caminho/do/repo`
 
-[Future enhancements and bugs are tracked here on Github](https://github.com/maks/MGit/issues).
+## Compilação
 
-## License
+Requer JDK 17.
 
-See [GPLv3](./LICENSE)
+```sh
+./gradlew assembleDebug
+```
 
-All code written by `maks@manichord.com` can at your option also be used under the [MIT license](https://en.wikipedia.org/wiki/MIT_License).
+O APK gerado fica em `app/build/outputs/apk/debug/`.
 
-## Help
+## Licença
 
-If you want to help improve this project, contributions, especially translations are very welcome. Also contributions to documentation via the wiki for this repo are also most welcome!
+Veja [GPLv3](./COPYING).
 
-### Contributing code
+Todo o código escrito por `maks@manichord.com` pode, a seu critério, também ser usado sob a [licença MIT](https://pt.wikipedia.org/wiki/Licen%C3%A7a_MIT).
 
-If you would like to contribute code, either a bugfix or a new feature, please make sure there is a open issue that addresses the new code. 
-**No Pull Requests** will be merged that do not reference an existing issue in the repo.
+## Contribuindo
 
-Please use the Android Studio formatting settings set for this project in the repo.
+Contribuições são bem-vindas, principalmente correções e traduções.
 
-All strings visible to the user need to go into strings resource file. 
-
-#### Project Goals
-
-* Provide the best GUI git client available on any platform
-* Be usable on both phone, tablet and laptop form-factor devices
-
-#### Non-goals for the project
-
-* Support for proprietary vendor APIs (eg. Github)
-
-#### Major Contributions
-
-For new features, a discussion of the new functionality may need to take place in the comments on the issue covering it, so it may be best for that to occur before you spend time on writing the new code.
-
-The app is about to have a major restructure. All new functionality in the app will be written in Kotlin/Rx per #277. Please be aware that the project is now using Data Binding Library and all future functionality should make use of it.
-
-#### Submitting a Pull Request (PR)
-Fork from this repo, create a new branch, commit your changes and then send a pull request against the **master** branch of this repo.
-
-If you are working on a branch for some time, you may find that changes to master get merged in the meantime, if that happens please do **NOT** merge master into your branch! Instead rebase your branch onto the current head of master.
+* Todos os textos visíveis ao usuário devem ficar nos arquivos de recursos de strings (`res/values*/strings*.xml`).
+* Use as configurações de formatação do Android Studio definidas no projeto.
+* Faça um fork, crie uma branch, faça seus commits e abra um pull request contra a branch **main**. Se a `main` avançar enquanto você trabalha, faça rebase da sua branch em vez de merge.
