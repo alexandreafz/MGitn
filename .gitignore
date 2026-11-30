@@ -51,3 +51,4 @@ local.properties
 app/src/main/resources
 .kotlin
 dist/
+LEIA-ME-local.md
