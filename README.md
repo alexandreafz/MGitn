@@ -115,7 +115,7 @@ See [GPLv3](./COPYING).
 
 All code written by `maks@manichord.com` may, at your option, also be used under the [MIT license](https://en.wikipedia.org/wiki/MIT_License).
 
-**Fork maintained by:** Alexandre Ferreira, [github.com/alexandreafz](https://github.com/alexandreafz). Original authors: [MGit](https://github.com/maks/MGit) and [SGit](https://github.com/sheimi/SGit).
+**Fork maintained by:** Alexandre Ferreira, [github.com/alexandreafz/alexandreafz](https://github.com/alexandreafz/alexandreafz). Original authors: [MGit](https://github.com/maks/MGit) and [SGit](https://github.com/sheimi/SGit).
 
 ---
 
@@ -227,4 +227,4 @@ Veja [GPLv3](./COPYING).
 
 Todo o código escrito por `maks@manichord.com` pode, a seu critério, também ser usado sob a [licença MIT](https://pt.wikipedia.org/wiki/Licen%C3%A7a_MIT).
 
-**Fork mantido por:** Alexandre Ferreira, [github.com/alexandreafz](https://github.com/alexandreafz). Autores originais: [MGit](https://github.com/maks/MGit) e [SGit](https://github.com/sheimi/SGit).
+**Fork mantido por:** Alexandre Ferreira, [github.com/alexandreafz/alexandreafz](https://github.com/alexandreafz/alexandreafz). Autores originais: [MGit](https://github.com/maks/MGit) e [SGit](https://github.com/sheimi/SGit).
